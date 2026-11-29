@@ -15,6 +15,8 @@ that renders an "index" page at /simple_index.
     'data': [
         'views/index_template.xml',
     ],
+    'price': 9.99,
+    'currency': 'USD',
     'installable': True,
     'application': False,
 }
